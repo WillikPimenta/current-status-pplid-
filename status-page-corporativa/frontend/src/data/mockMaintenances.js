@@ -1,0 +1,28 @@
+export const mockMaintenances = [
+  {
+    id: 1,
+    service: 16,
+    service_name: "Integracao Teams",
+    service_group: "Integracoes e APIs",
+    title: "Atualizacao programada da integracao Teams",
+    description: "Janela para atualizacao de conectores e validacao de envio de mensagens.",
+    impact: "Comunicados automaticos podem sofrer atraso durante a janela.",
+    start: "2026-05-27T20:00:00-03:00",
+    end: "2026-05-27T22:00:00-03:00",
+    owner: "Comunicacao Operacional",
+    status: "scheduled",
+  },
+  {
+    id: 2,
+    service: 12,
+    service_name: "Dashboard Operacional",
+    service_group: "Indicadores e Relatorios",
+    title: "Manutencao concluida no dashboard operacional",
+    description: "Ajuste preventivo em consultas agregadas do dashboard.",
+    impact: "Sem impacto apos conclusao da janela.",
+    start: "2026-05-21T20:00:00-03:00",
+    end: "2026-05-21T22:00:00-03:00",
+    owner: "BI Corporativo",
+    status: "completed",
+  },
+];
